@@ -1,0 +1,53 @@
+{
+    "name": "ai-nostra/lifecycle",
+    "description": "A generic life-event engine for Laravel: append-only event logs with partial dates, lifecycle rules, corrections and rebuildable projections.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "lifecycle", "life-events", "event-log", "bitemporal", "projection"],
+    "homepage": "https://github.com/AI-nostra/lifecycle",
+    "support": {
+        "issues": "https://github.com/AI-nostra/ecosystem/issues",
+        "source": "https://github.com/AI-nostra/lifecycle"
+    },
+    "require": {
+        "php": "^8.4",
+        "ai-nostra/partial-date": "^0.2",
+        "illuminate/console": "^13.0",
+        "illuminate/contracts": "^13.0",
+        "illuminate/database": "^13.0",
+        "illuminate/events": "^13.0",
+        "illuminate/support": "^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^11.5",
+        "pestphp/pest": "^5.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "AiNostra\\Lifecycle\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "AiNostra\\Lifecycle\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "AiNostra\\Lifecycle\\LifecycleServiceProvider"
+            ],
+            "aliases": {
+                "Lifecycle": "AiNostra\\Lifecycle\\Facades\\Lifecycle"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
